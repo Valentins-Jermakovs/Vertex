@@ -109,7 +109,7 @@ const certificates = [
 
         category: "Programming",
 
-        document: "assets/documents/certificates/1059c4f7-42d2-421b-b288-ce9dcb020509.pdf"
+        document: "assets/documents/certificates/python.png"
     },
 
 
@@ -124,7 +124,7 @@ const certificates = [
 
         category: "Programming",
 
-        document: "assets/documents/certificates/91db6352-902c-41dd-ab27-856685f6fef4.pdf"
+        document: "assets/documents/certificates/c-plus-plus.png"
     },
 
 
@@ -139,7 +139,7 @@ const certificates = [
 
         category: "Programming",
 
-        document: "assets/documents/certificates/ab67657f-d892-40fd-a718-0cde41b47073.pdf"
+        document: "assets/documents/certificates/c.png"
     },
 
 
@@ -154,7 +154,7 @@ const certificates = [
 
         category: "Databases",
 
-        document: "assets/documents/certificates/ddf78bde-6405-4a7a-9b52-4781f1fb80c4.pdf"
+        document: "assets/documents/certificates/sql.png"
     },
 
 
@@ -169,7 +169,7 @@ const certificates = [
 
         category: "Web development",
 
-        document: "assets/documents/certificates/e76ee31e-8423-4b13-a4e6-a27b395823e6.pdf"
+        document: "assets/documents/certificates/html.png"
     },
 
 
@@ -184,7 +184,7 @@ const certificates = [
 
         category: "Systems",
 
-        document: "assets/documents/certificates/_certificate_vj24011-edu-rta-lv_463c822e-8614-427c-856d-c007758a27d5.pdf"
+        document: "assets/documents/certificates/linux.png"
     },
 
 
@@ -199,7 +199,7 @@ const certificates = [
 
         category: "Security",
 
-        document: "assets/documents/certificates/_certificate_vj24011-edu-rta-lv_8ebd201d-dc1f-4efa-b80b-fad710679b92.pdf"
+        document: "assets/documents/certificates/endpoint-security.png"
     },
 
 
@@ -214,7 +214,7 @@ const certificates = [
 
         category: "Networking",
 
-        document: "assets/documents/certificates/_certificate_vj24011-edu-rta-lv_b3d1563a-38f7-4cd3-9d50-50b47f1bbce3.pdf"
+        document: "assets/documents/certificates/networks.png"
     },
 
 
@@ -229,7 +229,7 @@ const certificates = [
 
         category: "Artificial intelligence",
 
-        document: "assets/documents/certificates/Jermakovs.pdf"
+        document: "assets/documents/certificates/generative-ai.png"
     },
 
 
