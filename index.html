@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="author" content="Valentins Jermakovs">
+    <meta name="description"
+        content="VERTEX is the portfolio of Valentins Jermakovs, a software developer and Computer Systems student in Latvia. Explore software projects, technical skills, and certificates.">
+    <meta name="theme-color" content="#161616">
+    <meta name="robots" content="index, follow">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="VERTEX">
+    <meta property="og:description"
+        content="Software projects, technical skills, and certificates by Valentins Jermakovs.">
+    <meta name="twitter:card" content="summary">
+
+    <title>VERTEX</title>
+
+    <link rel="icon" type="image/png" href="assets/images/profile/logo.png">
+
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest" defer></script>
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/ScrollTrigger.min.js"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Scripts -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div class="background-base"></div>
+    <div class="background-polygons" aria-hidden="true">
+
+        <svg viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+
+            <defs>
+
+                <linearGradient id="facet-gradient-blue" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="var(--color-blue)" stop-opacity="0.12" />
+                    <stop offset="100%" stop-color="var(--color-blue)" stop-opacity="0.01" />
+                </linearGradient>
+
+                <linearGradient id="facet-gradient-light" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="var(--art-facet-edge)" stop-opacity="0.8" />
+                    <stop offset="100%" stop-color="transparent" />
+                </linearGradient>
+
+            </defs>
+
+
+            <!-- LEFT TOP -->
+
+            <g class="facet-group facet-group-one">
+
+                <polygon class="background-facet facet-one" points="0,100 260,0 480,160 280,340 60,270"
+                    fill="var(--art-facet-one)" />
+
+                <polygon class="background-facet facet-two" points="260,0 480,160 620,60 490,0"
+                    fill="url(#facet-gradient-blue)" />
+
+                <polygon class="background-facet facet-three" points="60,270 280,340 200,510 0,450"
+                    fill="var(--art-facet-three)" />
+
+                <polygon points="280,340 480,160 620,350 410,490" fill="var(--art-facet-four)" />
+
+                <path d="M0 100 L260 0 L480 160 L280 340 L60 270 Z" fill="none" stroke="var(--art-facet-edge)"
+                    stroke-width="1" />
+
+                <path d="M260 0 L280 340 L480 160" fill="none" stroke="var(--art-facet-edge)" stroke-width="1" />
+
+            </g>
+
+
+            <!-- RIGHT TOP -->
+
+            <g class="facet-group facet-group-two">
+
+                <polygon points="1020,0 1320,0 1600,130 1390,320 1130,230" fill="var(--art-facet-two)" />
+
+                <polygon points="1320,0 1600,130 1600,400 1390,320" fill="url(#facet-gradient-blue)" />
+
+                <polygon points="1130,230 1390,320 1290,510 1030,420" fill="var(--art-facet-three)" />
+
+                <polygon points="1390,320 1600,400 1600,650 1290,510" fill="var(--art-facet-four)" />
+
+                <path d="M1020 0 L1320 0 L1600 130 L1390 320 L1130 230 Z" fill="none" stroke="var(--art-facet-edge)"
+                    stroke-width="1" />
+
+                <path d="M1320 0 L1390 320 L1130 230" fill="none" stroke="var(--art-facet-edge)" stroke-width="1" />
+
+            </g>
+
+
+            <!-- LEFT BOTTOM -->
+
+            <g class="facet-group facet-group-three">
+
+                <polygon points="0,620 250,450 470,620 280,850 0,900" fill="var(--art-facet-three)" />
+
+                <polygon points="250,450 470,620 620,510 470,400" fill="var(--art-facet-one)" />
+
+                <polygon points="280,850 470,620 620,780 450,1000 0,1000" fill="var(--art-facet-four)" />
+
+                <path d="M0 620 L250 450 L470 620 L280 850 L0 900" fill="none" stroke="var(--art-facet-edge)"
+                    stroke-width="1" />
+
+                <path d="M250 450 L280 850 L470 620" fill="none" stroke="var(--art-facet-edge)" stroke-width="1" />
+
+            </g>
+
+
+            <!-- RIGHT BOTTOM -->
+
+            <g class="facet-group facet-group-four">
+
+                <polygon points="1100,650 1320,450 1600,570 1600,900 1370,1000" fill="var(--art-facet-four)" />
+
+                <polygon points="1320,450 1600,570 1480,750 1250,680" fill="var(--art-facet-two)" />
+
+                <polygon points="1250,680 1480,750 1370,1000 1100,850" fill="url(#facet-gradient-blue)" />
+
+                <path d="M1100 650 L1320 450 L1600 570 L1600 900 L1370 1000 Z" fill="none"
+                    stroke="var(--art-facet-edge)" stroke-width="1" />
+
+                <path d="M1320 450 L1250 680 L1480 750" fill="none" stroke="var(--art-facet-edge)" stroke-width="1" />
+
+            </g>
+
+
+            <!-- SMALL FLOATING POLYGONS -->
+
+            <g class="facet-details">
+
+                <polygon class="facet-detail" points="690,120 770,75 850,145 770,205"
+                    fill="var(--art-facet-one)" stroke="var(--art-facet-edge)" />
+
+                <polygon class="facet-detail" points="850,390 920,340 990,410 920,480"
+                    fill="var(--art-facet-two)" stroke="var(--art-facet-edge)" />
+
+                <polygon class="facet-detail" points="600,720 660,680 730,735 670,800"
+                    fill="var(--art-facet-three)" stroke="var(--art-facet-edge)" />
+
+                <polygon class="facet-detail" points="1040,780 1100,735 1170,795 1100,860"
+                    fill="var(--art-facet-four)" stroke="var(--art-facet-edge)" />
+
+            </g>
+
+
+            <!-- TECHNICAL GRID LINES -->
+
+            <g fill="none" stroke="var(--art-facet-edge)" stroke-width="0.7" opacity="0.7">
+
+                <path d="M0 500 L500 0" />
+                <path d="M1100 1000 L1600 500" />
+
+                <path d="M0 300 L300 0" />
+                <path d="M1300 0 L1600 300" />
+
+            </g>
+
+
+            <!-- SMALL CROSSHAIRS -->
+
+            <g fill="none" stroke="var(--color-blue-light)" stroke-width="1" opacity="0.25">
+
+                <path d="M750 300h20m-10-10v20" />
+                <path d="M960 650h20m-10-10v20" />
+                <path d="M550 250h20m-10-10v20" />
+                <path d="M1200 300h20m-10-10v20" />
+
+            </g>
+
+        </svg>
+
+    </div>
+
+    <!-- Navigation -->
+    <header class="header" id="header">
+
+        <div class="container header-container">
+
+            <a href="#home" class="logo">
+                <img src="assets/images/profile/logo.png" alt="" class="logo-image">
+                <span class="logo-text">VERTEX</span>
+            </a>
+
+            <nav class="navigation" id="navigation" aria-label="Primary navigation">
+
+                <a href="#home" class="nav-link active">
+                    <span>01</span> HOME
+                </a>
+
+                <a href="#about" class="nav-link">
+                    <span>02</span> ABOUT
+                </a>
+
+                <a href="#projects" class="nav-link">
+                    <span>03</span> PROJECTS
+                </a>
+
+                <a href="#certificates" class="nav-link">
+                    <span>04</span> CERTIFICATES
+                </a>
+
+                <a href="#contact" class="nav-link">
+                    <span>05</span> CONTACT
+                </a>
+
+            </nav>
+
+            <div class="header-actions">
+
+                <a href="https://github.com/Valentins-Jermakovs" target="_blank" rel="noopener noreferrer"
+                    class="header-github">
+
+                    GITHUB
+
+                    <i data-lucide="arrow-up-right"></i>
+
+                </a>
+
+                <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme"
+                    title="Switch to light theme">
+                    <i data-lucide="sun" aria-hidden="true"></i>
+                </button>
+
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                    <i data-lucide="menu"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero section" id="home">
+
+            <div class="container hero-container">
+
+                <div class="hero-content">
+
+                    <div class="section-label hero-label">
+                        <span class="status-indicator"></span>
+                        <i data-lucide="terminal" class="label-icon" aria-hidden="true"></i>
+                        SOFTWARE DEVELOPER / COMPUTER SYSTEMS
+                    </div>
+
+                    <h1 class="hero-title">
+                        Valentins
+                        <span>Jermakovs</span>
+                    </h1>
+
+                    <div class="hero-description">
+
+                        <div class="hero-line"></div>
+
+                        <p>
+                            Building software, exploring technology
+                            and engineering digital solutions.
+                        </p>
+
+                    </div>
+
+                    <div class="hero-actions">
+
+                        <a href="#projects" class="button button-primary">
+
+                            EXPLORE PROJECTS
+
+                            <i data-lucide="arrow-down-right"></i>
+
+                        </a>
+
+                        <a href="#contact" class="button button-secondary">
+
+                            GET IN TOUCH
+
+                            <i data-lucide="arrow-up-right"></i>
+
+                        </a>
+
+                    </div>
+
+                    <div class="hero-meta">
+
+                        <div>
+                            <span class="meta-label">LOCATION</span>
+                            <span class="meta-value">LATVIA</span>
+                        </div>
+
+                        <div>
+                            <span class="meta-label">FIELD</span>
+                            <span class="meta-value">COMPUTER SYSTEMS</span>
+                        </div>
+
+                        <div>
+                            <span class="meta-label">STATUS</span>
+                            <span class="meta-value status-available">
+                                <span class="status-indicator"></span>
+                                LEARNING & BUILDING
+                            </span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Flat Ubuntu server illustration -->
+                <div class="hero-visual">
+
+                    <div class="server-artwork" role="img"
+                        aria-label="Flat Ubuntu server rack with five hardware bays">
+
+                        <svg class="server-illustration" viewBox="145 98 350 461" aria-hidden="true"
+                            focusable="false">
+
+                            <defs>
+
+                                <pattern id="server-grid" width="12" height="12" patternUnits="userSpaceOnUse">
+                                    <path d="M12 0H0V12" fill="none" stroke="var(--art-server-grid)"
+                                        stroke-width="0.7" />
+                                </pattern>
+
+                            </defs>
+
+                            <g transform="translate(15 -35)">
+
+                                <rect x="205" y="175" width="200" height="377" fill="var(--art-server-front)"
+                                    stroke="var(--art-server-border)" stroke-width="2" />
+                                <rect x="205" y="175" width="200" height="4" fill="var(--art-server-highlight)" />
+
+
+                                <!-- Front upper panel -->
+
+                                <rect x="218" y="188" width="174" height="65" fill="var(--art-server-panel)"
+                                    stroke="var(--art-server-border)" stroke-width="1" />
+
+
+                                <!-- Ubuntu branding -->
+
+                                <g transform="translate(237 208)">
+
+                                    <circle cx="0" cy="0" r="9" fill="none" stroke="var(--art-ubuntu-orange)"
+                                        stroke-width="2" />
+
+                                    <circle cx="-8" cy="-4" r="2.5" fill="var(--art-ubuntu-orange)" />
+
+                                    <circle cx="8" cy="-4" r="2.5" fill="var(--art-ubuntu-orange)" />
+
+                                    <circle cx="0" cy="9" r="2.5" fill="var(--art-ubuntu-orange)" />
+
+                                </g>
+
+
+                                <!-- Power indicator -->
+
+                                <circle cx="369" cy="208" r="3.5" fill="var(--art-server-status)" />
+
+                                <circle cx="369" cy="223" r="2" fill="var(--art-server-led-secondary)" />
+
+
+                                <!-- Hardware bay 01 -->
+
+                                <g class="server-module">
+
+                                    <rect x="218" y="263" width="174" height="48" fill="var(--art-server-panel)"
+                                        stroke="var(--art-server-border)" />
+
+                                    <rect x="229" y="273" width="85" height="28" fill="url(#server-grid)"
+                                        stroke="var(--art-server-vent)" stroke-width="0.8" />
+
+                                    <g transform="translate(347 287)">
+                                        <g class="server-fan-blades">
+                                            <circle r="10" fill="none" stroke="var(--art-server-fan)"
+                                                stroke-width="1.5" />
+                                            <g fill="var(--art-server-fan)">
+                                                <path d="M-1 -2 C-3 -4 -2 -7 1 -9 C3 -7 3 -4 1 -1 Z" />
+                                                <path d="M-1 -2 C-3 -4 -2 -7 1 -9 C3 -7 3 -4 1 -1 Z"
+                                                    transform="rotate(120)" />
+                                                <path d="M-1 -2 C-3 -4 -2 -7 1 -9 C3 -7 3 -4 1 -1 Z"
+                                                    transform="rotate(240)" />
+                                            </g>
+                                            <circle r="1.5" fill="var(--art-server-panel)" />
+                                        </g>
+                                    </g>
+
+                                    <circle cx="375" cy="278" r="2.5" fill="var(--art-server-status)" />
+
+                                </g>
+
+
+                                <!-- Hardware bay 02 -->
+
+                                <g class="server-module">
+
+                                    <rect x="218" y="320" width="174" height="48" fill="var(--art-server-panel)"
+                                        stroke="var(--art-server-border)" />
+
+                                    <g fill="none" stroke="var(--art-server-vent)" stroke-width="1.5">
+
+                                        <path d="M231 332h55m-55 6h55m-55 6h55m-55 6h55" />
+
+                                    </g>
+
+                                    <rect x="319" y="332" width="45" height="24" fill="var(--art-server-drive)"
+                                        stroke="var(--art-server-border)" />
+
+                                    <circle cx="375" cy="344" r="2.5" fill="var(--art-server-status)" />
+
+                                </g>
+
+
+                                <!-- Hardware bay 03 -->
+
+                                <g class="server-module">
+
+                                    <rect x="218" y="377" width="174" height="48" fill="var(--art-server-panel)"
+                                        stroke="var(--art-server-border)" />
+
+                                    <g fill="none" stroke="var(--art-server-vent)" stroke-width="1.5">
+
+                                        <path d="M231 389h55m-55 6h55m-55 6h55m-55 6h55" />
+
+                                    </g>
+
+                                    <g transform="translate(347 401)">
+                                        <g class="server-fan-blades">
+                                            <circle r="10" fill="none" stroke="var(--art-server-fan)"
+                                                stroke-width="1.5" />
+                                            <g fill="var(--art-server-fan)">
+                                                <path d="M-1 -2 C-3 -4 -2 -7 1 -9 C3 -7 3 -4 1 -1 Z" />
+                                                <path d="M-1 -2 C-3 -4 -2 -7 1 -9 C3 -7 3 -4 1 -1 Z"
+                                                    transform="rotate(120)" />
+                                                <path d="M-1 -2 C-3 -4 -2 -7 1 -9 C3 -7 3 -4 1 -1 Z"
+                                                    transform="rotate(240)" />
+                                            </g>
+                                            <circle r="1.5" fill="var(--art-server-panel)" />
+                                        </g>
+                                    </g>
+
+                                    <circle cx="375" cy="401" r="2.5" fill="var(--art-server-status)" />
+
+                                </g>
+
+
+                                <!-- Hardware bay 04 -->
+
+                                <g class="server-module">
+
+                                    <rect x="218" y="434" width="174" height="48" fill="var(--art-server-panel)"
+                                        stroke="var(--art-server-border)" />
+
+                                    <rect x="230" y="444" width="70" height="28" fill="var(--art-server-drive)"
+                                        stroke="var(--art-server-border)" />
+
+                                    <g stroke="var(--art-server-vent)" stroke-width="1.3">
+
+                                        <path d="M239 452h52m-52 5h52m-52 5h52" />
+
+                                    </g>
+
+                                    <circle cx="375" cy="458" r="2.5" fill="var(--art-server-status)" />
+
+                                </g>
+
+
+                                <!-- Hardware bay 05 / Network -->
+
+                                <g class="server-module">
+
+                                    <rect x="218" y="491" width="174" height="45" fill="var(--art-server-panel)"
+                                        stroke="var(--art-server-border)" />
+
+                                    <g fill="none" stroke="var(--art-server-fan)" stroke-width="1.2">
+
+                                        <rect x="232" y="502" width="27" height="21" />
+
+                                        <path d="M238 508h15m-15 5h15m-15 5h15" />
+
+                                    </g>
+
+                                    <g fill="var(--art-server-status)">
+
+                                        <circle cx="279" cy="508" r="2" />
+                                        <circle cx="289" cy="508" r="2" />
+                                        <circle cx="299" cy="508" r="2" />
+
+                                    </g>
+
+                                    <path d="M322 503h49v22h-49z" fill="var(--art-server-drive)"
+                                        stroke="var(--art-server-border)" />
+
+                                </g>
+
+
+                            </g>
+
+
+                        </svg>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="hero-footer container">
+
+                <span>SCROLL TO EXPLORE</span>
+
+                <div class="scroll-line"></div>
+
+                <span>01 / 05</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+        <section class="section about-section" id="about">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-index">
+                            <i data-lucide="user-round" class="heading-icon" aria-hidden="true"></i>
+                            01 — INTRODUCTION
+                        </span>
+                        <h2>About <span>me.</span></h2>
+                    </div>
+
+                    <span class="section-description">
+                        A brief introduction
+                    </span>
+
+                </div>
+
+
+                <div class="about-grid">
+
+                    <div class="about-main">
+
+                        <span class="about-overline">WHO I AM</span>
+
+                        <h3>
+                            Curious mind.
+                            <span>Engineering mindset.</span>
+                        </h3>
+
+                        <p>
+                            I am a Computer Systems student interested in software
+                            development, infrastructure and modern technologies.
+                        </p>
+
+                        <p>
+                            My focus is on building practical applications,
+                            understanding how systems work and exploring
+                            the intersection of software and engineering.
+                        </p>
+
+                        <a href="https://github.com/Valentins-Jermakovs" target="_blank" rel="noopener noreferrer"
+                            class="text-link">
+
+                            EXPLORE MY GITHUB
+
+                            <i data-lucide="arrow-up-right"></i>
+
+                        </a>
+
+                    </div>
+
+
+                    <div class="about-info">
+
+                        <div class="info-block">
+
+                            <span class="info-label">
+                                <i data-lucide="graduation-cap" class="heading-icon" aria-hidden="true"></i>
+                                EDUCATION
+                            </span>
+
+                            <h4>Computer Systems</h4>
+
+                            <p>Professional Bachelor's Degree</p>
+
+                        </div>
+
+                        <div class="info-block">
+
+                            <span class="info-label">
+                                <i data-lucide="lightbulb" class="heading-icon" aria-hidden="true"></i>
+                                INTERESTS
+                            </span>
+
+                            <div class="interest-tags">
+                                <span>Backend Development</span>
+                                <span>Infrastructure</span>
+                                <span>Local AI</span>
+                                <span>Linux</span>
+                                <span>System Design</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- TECH STACK -->
+                <div class="stack-section">
+
+                    <div class="stack-heading">
+
+                        <div>
+                            <span class="section-index">
+                                <i data-lucide="layers" class="heading-icon" aria-hidden="true"></i>
+                                TECHNICAL OVERVIEW
+                            </span>
+                            <h3>Technology <span>stack.</span></h3>
+                        </div>
+
+                        <span class="section-description">Tools & technologies</span>
+
+                    </div>
+
+
+                    <div class="stack-grid">
+
+                        <div class="stack-card">
+
+                            <span class="stack-number">01</span>
+                            <h4><i data-lucide="code" class="heading-icon" aria-hidden="true"></i> LANGUAGES</h4>
+
+                            <div class="stack-items">
+                                <span>Python</span>
+                                <span>C#</span>
+                                <span>JavaScript</span>
+                            </div>
+
+                        </div>
+
+
+                        <div class="stack-card">
+
+                            <span class="stack-number">02</span>
+                            <h4><i data-lucide="server" class="heading-icon" aria-hidden="true"></i> BACKEND</h4>
+
+                            <div class="stack-items">
+                                <span>FastAPI</span>
+                                <span>REST API</span>
+                                <span>SQLModel</span>
+                            </div>
+
+                        </div>
+
+
+                        <div class="stack-card">
+
+                            <span class="stack-number">03</span>
+                            <h4><i data-lucide="database" class="heading-icon" aria-hidden="true"></i> DATABASES</h4>
+
+                            <div class="stack-items">
+                                <span>PostgreSQL</span>
+                                <span>Redis</span>
+                            </div>
+
+                        </div>
+
+
+                        <div class="stack-card">
+
+                            <span class="stack-number">04</span>
+                            <h4><i data-lucide="network" class="heading-icon" aria-hidden="true"></i> INFRASTRUCTURE</h4>
+
+                            <div class="stack-items">
+                                <span>Linux</span>
+                                <span>Docker</span>
+                                <span>Git</span>
+                            </div>
+
+                        </div>
+
+
+                        <div class="stack-card">
+
+                            <span class="stack-number">05</span>
+                            <h4><i data-lucide="brain" class="heading-icon" aria-hidden="true"></i> AI & OTHER</h4>
+
+                            <div class="stack-items">
+                                <span>Local LLM</span>
+                                <span>HTTP APIs</span>
+                                <span>Automation</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECTS -->
+        <section class="section projects-section" id="projects">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-index">
+                            <i data-lucide="folder-code" class="heading-icon" aria-hidden="true"></i>
+                            02 — SELECTED WORK
+                        </span>
+                        <h2>Selected <span>projects.</span></h2>
+                    </div>
+
+                    <span class="section-description">
+                        Things I've built and explored
+                    </span>
+
+                </div>
+
+
+                <div class="projects-toolbar">
+
+                    <div class="filter-group" id="project-filters">
+
+                        <button class="filter-button active" data-filter="All">
+                            ALL
+                        </button>
+
+                        <button class="filter-button" data-filter="Backend">
+                            BACKEND
+                        </button>
+
+                        <button class="filter-button" data-filter="Desktop">
+                            DESKTOP
+                        </button>
+
+                        <button class="filter-button" data-filter="Infrastructure">
+                            INFRASTRUCTURE
+                        </button>
+
+                        <button class="filter-button" data-filter="AI">
+                            AI / ML
+                        </button>
+
+                    </div>
+
+                    <span class="results-count" id="project-count">
+                        00 PROJECTS
+                    </span>
+
+                </div>
+
+
+                <div class="projects-grid" id="projects-grid">
+                    <!-- Generated by JavaScript -->
+                </div>
+
+
+                <div class="projects-footer">
+
+                    <span>MORE PROJECTS ON GITHUB</span>
+
+                    <a href="https://github.com/Valentins-Jermakovs" target="_blank" rel="noopener noreferrer"
+                        class="text-link">
+
+                        VIEW REPOSITORIES
+
+                        <i data-lucide="arrow-up-right"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CERTIFICATES -->
+        <section class="section certificates-section" id="certificates">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-index">
+                            <i data-lucide="award" class="heading-icon" aria-hidden="true"></i>
+                            03 — ACHIEVEMENTS
+                        </span>
+                        <h2>Certificates <span>& credentials.</span></h2>
+                    </div>
+
+                    <span class="section-description">
+                        Education and professional development
+                    </span>
+
+                </div>
+
+
+                <div class="certificates-toolbar">
+
+                    <span class="mono-label">
+                        VERIFIED LEARNING / DOCUMENT ARCHIVE
+                    </span>
+
+                    <span class="results-count" id="certificate-count">
+                        00 DOCUMENTS
+                    </span>
+
+                </div>
+
+
+                <div class="certificates-grid" id="certificates-grid">
+                    <!-- Generated by JavaScript -->
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+        <section class="section contact-section" id="contact">
+
+            <div class="container">
+
+                <span class="section-index">
+                    <i data-lucide="send" class="heading-icon" aria-hidden="true"></i>
+                    04 — GET IN TOUCH
+                </span>
+
+                <div class="contact-content">
+
+                    <h2>
+                        Let's build
+                        <span>something.</span>
+                    </h2>
+
+                    <p>
+                        Interested in technology, software engineering
+                        or collaboration? Feel free to get in touch.
+                    </p>
+
+                    <a href="mailto:jermakovsvalentins@gmail.com" class="button button-primary contact-button">
+
+                        CONTACT ME
+
+                        <i data-lucide="arrow-up-right"></i>
+
+                    </a>
+
+                </div>
+
+
+                <div class="contact-links">
+
+                    <a href="https://github.com/Valentins-Jermakovs" target="_blank" rel="noopener noreferrer">
+                        <span class="contact-link-kind">SOCIAL / CODE</span>
+                        <span class="contact-link-title">GITHUB</span>
+                        <span class="contact-link-note">Projects and source code</span>
+                        <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+                    </a>
+
+                    <a href="mailto:jermakovsvalentins@gmail.com">
+                        <span class="contact-link-kind">DIRECT / EMAIL</span>
+                        <span class="contact-link-title">EMAIL</span>
+                        <span class="contact-link-note">Send me a message</span>
+                        <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container footer-container">
+
+            <a href="#home" class="logo">
+                <img src="assets/images/profile/logo.png" alt="" class="logo-image">
+                <span class="logo-text">VERTEX</span>
+            </a>
+
+            <span class="footer-copy">
+                © <span id="current-year"></span> VALENTINS JERMAKOVS
+            </span>
+
+            <span class="footer-label">
+                DESIGNED & DEVELOPED WITH PURPOSE
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- PROJECT MODAL -->
+    <div class="modal" id="project-modal" aria-hidden="true">
+
+        <div class="modal-backdrop" data-close-modal></div>
+
+        <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-project-title">
+
+            <button class="modal-close" data-close-modal aria-label="Close">
+                <i data-lucide="x"></i>
+            </button>
+
+            <div id="modal-project-content"></div>
+
+        </div>
+
+    </div>
+
+
+    <!-- CERTIFICATE VIEWER -->
+    <div class="modal document-modal" id="document-modal" aria-hidden="true">
+
+        <div class="modal-backdrop" data-close-modal></div>
+
+        <div class="document-modal-content" role="dialog" aria-modal="true" aria-label="Certificate viewer">
+
+            <div class="document-header">
+
+                <span id="document-title">CERTIFICATE VIEWER</span>
+
+                <div class="document-actions">
+
+                    <a href="#" id="document-download" download class="document-download">
+                        DOWNLOAD
+                        <i data-lucide="download"></i>
+                    </a>
+
+                    <button class="modal-close" data-close-modal aria-label="Close">
+                        <i data-lucide="x"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+            <iframe id="document-frame" title="Certificate PDF viewer"></iframe>
+            <img id="document-preview-image" class="document-preview-image" alt="" hidden>
+
+        </div>
+
+    </div>
+
+
+    <!-- Back to top -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+
+        <i data-lucide="arrow-up"></i>
+
+    </button>
+
+</body>
+
+</html>
