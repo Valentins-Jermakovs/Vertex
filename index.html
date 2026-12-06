@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-bs-theme="dark">
 
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#deddd5">
+    <meta name="theme-color" content="#161616">
     <meta name="description"
         content="Valentins Jermakovs — software development, computer systems and selected projects.">
     <title>Valentins Jermakovs</title>
@@ -31,7 +31,7 @@
     <header class="sticky-top border-bottom">
         <div class="container py-3">
             <div class="d-flex align-items-center justify-content-between gap-3">
-                <a class="brand" href="#home">Valentins Jermakovs</a>
+                <a class="brand" href="#home"><img src="assets/images/profile/favicon.png" alt="" width="28" height="28">Valentins Jermakovs</a>
 
                 <nav class="d-none d-lg-flex align-items-center gap-4" aria-label="Main navigation">
                     <a href="#about">About</a>
@@ -61,18 +61,37 @@
     </header>
 
     <main id="main">
-        <section class="container py-5" id="home" aria-labelledby="hero-title">
-            <div class="row py-lg-5">
-                <div class="col-12 col-lg-9" data-reveal>
-                    <p class="eyebrow">SOFTWARE DEVELOPER</p>
-                    <h1 id="hero-title" class="display-3 fw-semibold">Valentins Jermakovs</h1>
-                    <p class="lead col-lg-9 mt-4 mb-4">I build software, explore systems and learn by making practical
-                        things.</p>
-                    <div class="d-flex flex-wrap gap-2">
-                        <a class="btn btn-primary px-4 py-2" href="#projects">View projects</a>
-                        <a class="btn btn-outline-primary px-4 py-2" href="#contact">Contact</a>
+        <section class="hero" id="home" aria-labelledby="hero-title">
+            <div class="container py-5">
+                <div class="row align-items-center g-5 py-lg-4">
+                    <div class="col-12 col-lg-7" data-reveal>
+                        <p class="eyebrow">SOFTWARE DEVELOPER</p>
+                        <h1 id="hero-title" class="display-3 fw-semibold">Valentins Jermakovs</h1>
+                        <p class="lead col-lg-9 mt-4 mb-4">I build software, explore systems and learn by making practical
+                            things.</p>
+                        <div class="d-flex flex-wrap gap-2">
+                            <a class="btn btn-primary px-4 py-2" href="#projects">View projects</a>
+                            <a class="btn btn-outline-primary px-4 py-2" href="#contact">Contact</a>
+                        </div>
+                        <p class="mt-4 mb-0 text-secondary">Based in Latvia</p>
                     </div>
-                    <p class="mt-4 mb-0 text-secondary">Based in Latvia</p>
+                    <div class="col-12 col-lg-5" data-reveal>
+                        <svg class="hero-art" viewBox="0 0 1024 1024" role="img" aria-label="VJ monogram">
+                            <defs>
+                                <path id="vj" d="M192 332H292L352 567 412 332H512L404 692H300Z M642 332H832V562A130 130 0 0 1 572 562H672A30 30 0 0 0 732 562V412H642Z" />
+                                <pattern id="st" width="1024" height="36" y="332" patternUnits="userSpaceOnUse"><rect width="1024" height="26" fill="#fff" /></pattern>
+                                <mask id="stripes"><rect width="1024" height="1024" fill="url(#st)" /></mask>
+                            </defs>
+                            <circle class="ring" cx="512" cy="512" r="478" />
+                            <circle cx="512" cy="512" r="448" fill="none" stroke="#393939" stroke-width="2" />
+                            <path fill="#0f62fe" d="M512 512H132A380 380 0 0 1 512 132Z" />
+                            <path fill="#8a3ffc" d="M512 512V132A380 380 0 0 1 892 512Z" />
+                            <path fill="#0043ce" d="M512 512H892A380 380 0 0 1 512 892Z" />
+                            <path fill="#08bdba" d="M512 512V892A380 380 0 0 1 132 512Z" />
+                            <use href="#vj" x="14" y="14" fill="#161616" />
+                            <use href="#vj" fill="#f4f4f4" mask="url(#stripes)" />
+                        </svg>
+                    </div>
                 </div>
             </div>
         </section>
@@ -89,7 +108,7 @@
             </div>
         </section>
 
-        <section class="paper-section py-5 border-top border-bottom" id="stack" aria-labelledby="stack-title">
+        <section class="alt-section py-5 border-top border-bottom" id="stack" aria-labelledby="stack-title">
             <div class="container">
                 <div class="mb-4" data-reveal>
                     <p class="eyebrow"><i data-lucide="layers" aria-hidden="true"></i> TOOLKIT</p>
@@ -97,7 +116,7 @@
                 </div>
                 <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-5 g-3">
                     <div class="col" data-reveal>
-                        <article class="card h-100 rounded-0">
+                        <article class="card h-100">
                             <div class="card-body">
                                 <h3 class="h5">Languages</h3>
                                 <p class="mb-0">Python, C#, JavaScript</p>
@@ -105,7 +124,7 @@
                         </article>
                     </div>
                     <div class="col" data-reveal>
-                        <article class="card h-100 rounded-0">
+                        <article class="card h-100">
                             <div class="card-body">
                                 <h3 class="h5">Frontend</h3>
                                 <p class="mb-0">HTML, CSS, Bootstrap, Vue.js, Svelte</p>
@@ -113,7 +132,7 @@
                         </article>
                     </div>
                     <div class="col" data-reveal>
-                        <article class="card h-100 rounded-0">
+                        <article class="card h-100">
                             <div class="card-body">
                                 <h3 class="h5">Backend</h3>
                                 <p class="mb-0">FastAPI, REST API, SQLModel</p>
@@ -121,7 +140,7 @@
                         </article>
                     </div>
                     <div class="col" data-reveal>
-                        <article class="card h-100 rounded-0">
+                        <article class="card h-100">
                             <div class="card-body">
                                 <h3 class="h5">Databases</h3>
                                 <p class="mb-0">PostgreSQL, Redis</p>
@@ -129,7 +148,7 @@
                         </article>
                     </div>
                     <div class="col" data-reveal>
-                        <article class="card h-100 rounded-0">
+                        <article class="card h-100">
                             <div class="card-body">
                                 <h3 class="h5">Infrastructure</h3>
                                 <p class="mb-0">Linux, Docker, Git</p>
@@ -149,92 +168,57 @@
 
             <div class="list-group list-group-flush">
                 <article class="list-group-item bg-transparent px-0 py-4" data-reveal>
-                    <h3 class="h4"><a href="https://github.com/Valentins-Jermakovs/Stellar" target="_blank"
-                            rel="noopener noreferrer">STELLAR</a></h3>
-                    <p class="mb-0 text-secondary">A CV generation platform with document processing, backend services
-                        and multilingual PDF generation.</p>
+                    <h3 class="h4"><a href="https://github.com/Valentins-Jermakovs/Stellar" target="_blank" rel="noopener noreferrer">STELLAR</a></h3>
+                    <p class="mb-0 text-secondary">A CV generation platform with document processing, backend services and multilingual PDF generation.</p>
                 </article>
                 <article class="list-group-item bg-transparent px-0 py-4" data-reveal>
-                    <h3 class="h4"><a href="https://github.com/Valentins-Jermakovs/Orion" target="_blank"
-                            rel="noopener noreferrer">ORION</a></h3>
-                    <p class="mb-0 text-secondary">A job search and management platform with backend services and
-                        asynchronous data processing.</p>
+                    <h3 class="h4"><a href="https://github.com/Valentins-Jermakovs/Orion" target="_blank" rel="noopener noreferrer">ORION</a></h3>
+                    <p class="mb-0 text-secondary">A job search and management platform with backend services and asynchronous data processing.</p>
                 </article>
                 <article class="list-group-item bg-transparent px-0 py-4" data-reveal>
-                    <h3 class="h4"><a href="https://github.com/Valentins-Jermakovs/Meridian" target="_blank"
-                            rel="noopener noreferrer">MERIDIAN</a></h3>
+                    <h3 class="h4"><a href="https://github.com/Valentins-Jermakovs/Meridian" target="_blank" rel="noopener noreferrer">MERIDIAN</a></h3>
                     <p class="mb-0 text-secondary">An authentication and user-management API.</p>
                 </article>
             </div>
         </section>
 
-        <section class="paper-section py-5 border-top border-bottom" id="certificates"
+        <section class="alt-section py-5 border-top border-bottom" id="certificates"
             aria-labelledby="certificates-title">
             <div class="container">
                 <div class="mb-4" data-reveal>
                     <p class="eyebrow"><i data-lucide="graduation-cap" aria-hidden="true"></i> LEARNING</p>
-                    <h2 id="certificates-title">Certificates & courses</h2>
+                    <h2 id="certificates-title">Certificates &amp; courses</h2>
                 </div>
                 <ul class="list-group list-group-flush">
-                    <li
-                        class="list-group-item bg-transparent px-0 d-flex flex-column flex-md-row justify-content-between gap-1">
-                        <a href="assets/documents/certificates/python.png" target="_blank"
-                            rel="noopener noreferrer">Introduction to Python</a><span class="text-secondary">SoloLearn ·
-                            30 Nov 2024</span>
+                    <li class="list-group-item bg-transparent px-0 d-flex flex-column flex-md-row justify-content-between gap-1">
+                        <a href="assets/documents/certificates/python.png" target="_blank" rel="noopener noreferrer">Introduction to Python</a><span class="text-secondary">SoloLearn · 30 Nov 2024</span>
                     </li>
-                    <li
-                        class="list-group-item bg-transparent px-0 d-flex flex-column flex-md-row justify-content-between gap-1">
-                        <a href="assets/documents/certificates/c-plus-plus.png" target="_blank"
-                            rel="noopener noreferrer">Introduction to C++</a><span class="text-secondary">SoloLearn · 03
-                            Nov 2024</span>
+                    <li class="list-group-item bg-transparent px-0 d-flex flex-column flex-md-row justify-content-between gap-1">
+                        <a href="assets/documents/certificates/c-plus-plus.png" target="_blank" rel="noopener noreferrer">Introduction to C++</a><span class="text-secondary">SoloLearn · 03 Nov 2024</span>
                     </li>
-                    <li
-                        class="list-group-item bg-transparent px-0 d-flex flex-column flex-md-row justify-content-between gap-1">
-                        <a href="assets/documents/certificates/c.png" target="_blank"
-                            rel="noopener noreferrer">Introduction to C#</a><span class="text-secondary">SoloLearn · 15
-                            Feb 2025</span>
+                    <li class="list-group-item bg-transparent px-0 d-flex flex-column flex-md-row justify-content-between gap-1">
+                        <a href="assets/documents/certificates/c.png" target="_blank" rel="noopener noreferrer">Introduction to C#</a><span class="text-secondary">SoloLearn · 15 Feb 2025</span>
                     </li>
-                    <li
-                        class="list-group-item bg-transparent px-0 d-flex flex-column flex-md-row justify-content-between gap-1">
-                        <a href="assets/documents/certificates/sql.png" target="_blank"
-                            rel="noopener noreferrer">Introduction to SQL</a><span class="text-secondary">SoloLearn · 17
-                            Nov 2024</span>
+                    <li class="list-group-item bg-transparent px-0 d-flex flex-column flex-md-row justify-content-between gap-1">
+                        <a href="assets/documents/certificates/sql.png" target="_blank" rel="noopener noreferrer">Introduction to SQL</a><span class="text-secondary">SoloLearn · 17 Nov 2024</span>
                     </li>
-                    <li
-                        class="list-group-item bg-transparent px-0 d-flex flex-column flex-md-row justify-content-between gap-1">
-                        <a href="assets/documents/certificates/html.png" target="_blank"
-                            rel="noopener noreferrer">Introduction to HTML</a><span class="text-secondary">SoloLearn ·
-                            10 Feb 2025</span>
+                    <li class="list-group-item bg-transparent px-0 d-flex flex-column flex-md-row justify-content-between gap-1">
+                        <a href="assets/documents/certificates/html.png" target="_blank" rel="noopener noreferrer">Introduction to HTML</a><span class="text-secondary">SoloLearn · 10 Feb 2025</span>
                     </li>
-                    <li
-                        class="list-group-item bg-transparent px-0 d-flex flex-column flex-md-row justify-content-between gap-1">
-                        <a href="assets/documents/certificates/linux.png" target="_blank"
-                            rel="noopener noreferrer">Linux Essentials</a><span class="text-secondary">Cisco Networking
-                            Academy · 06 Jan 2025</span>
+                    <li class="list-group-item bg-transparent px-0 d-flex flex-column flex-md-row justify-content-between gap-1">
+                        <a href="assets/documents/certificates/linux.png" target="_blank" rel="noopener noreferrer">Linux Essentials</a><span class="text-secondary">Cisco Networking Academy · 06 Jan 2025</span>
                     </li>
-                    <li
-                        class="list-group-item bg-transparent px-0 d-flex flex-column flex-md-row justify-content-between gap-1">
-                        <a href="assets/documents/certificates/endpoint-security.png" target="_blank"
-                            rel="noopener noreferrer">Endpoint Security</a><span class="text-secondary">Cisco Networking
-                            Academy · 30 May 2025</span>
+                    <li class="list-group-item bg-transparent px-0 d-flex flex-column flex-md-row justify-content-between gap-1">
+                        <a href="assets/documents/certificates/endpoint-security.png" target="_blank" rel="noopener noreferrer">Endpoint Security</a><span class="text-secondary">Cisco Networking Academy · 30 May 2025</span>
                     </li>
-                    <li
-                        class="list-group-item bg-transparent px-0 d-flex flex-column flex-md-row justify-content-between gap-1">
-                        <a href="assets/documents/certificates/networks.png" target="_blank"
-                            rel="noopener noreferrer">CCNA: Introduction to Networks</a><span
-                            class="text-secondary">Cisco Networking Academy · 22 Jan 2025</span>
+                    <li class="list-group-item bg-transparent px-0 d-flex flex-column flex-md-row justify-content-between gap-1">
+                        <a href="assets/documents/certificates/networks.png" target="_blank" rel="noopener noreferrer">CCNA: Introduction to Networks</a><span class="text-secondary">Cisco Networking Academy · 22 Jan 2025</span>
                     </li>
-                    <li
-                        class="list-group-item bg-transparent px-0 d-flex flex-column flex-md-row justify-content-between gap-1">
-                        <a href="assets/documents/certificates/generative-ai.png" target="_blank"
-                            rel="noopener noreferrer">Generative AI Day</a><span class="text-secondary">RTU Rēzekne
-                            Academy · 05 Jun 2025</span>
+                    <li class="list-group-item bg-transparent px-0 d-flex flex-column flex-md-row justify-content-between gap-1">
+                        <a href="assets/documents/certificates/generative-ai.png" target="_blank" rel="noopener noreferrer">Generative AI Day</a><span class="text-secondary">RTU Rēzekne Academy · 05 Jun 2025</span>
                     </li>
-                    <li
-                        class="list-group-item bg-transparent px-0 d-flex flex-column flex-md-row justify-content-between gap-1">
-                        <a href="assets/documents/certificates/Screenshot%202025-07-10%20at%2015-29-15%20.png"
-                            target="_blank" rel="noopener noreferrer">Foundational C# with Microsoft</a><span
-                            class="text-secondary">freeCodeCamp · Microsoft · 10 Jul 2025</span>
+                    <li class="list-group-item bg-transparent px-0 d-flex flex-column flex-md-row justify-content-between gap-1">
+                        <a href="assets/documents/certificates/Screenshot%202025-07-10%20at%2015-29-15%20.png" target="_blank" rel="noopener noreferrer">Foundational C# with Microsoft</a><span class="text-secondary">freeCodeCamp · Microsoft · 10 Jul 2025</span>
                     </li>
                 </ul>
             </div>
@@ -253,8 +237,7 @@
                     <a class="btn btn-outline-primary px-4 py-2" href="https://github.com/Valentins-Jermakovs"
                         target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false"
                             viewBox="0 0 24 24" fill="currentColor">
-                            <path
-                                d="M12 .297a12 12 0 0 0-3.794 23.385c.6.111.82-.261.82-.577v-2.234c-3.338.726-4.043-1.416-4.043-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.085 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.762-1.605-2.665-.304-5.467-1.333-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.536-1.524.117-3.176 0 0 1.008-.323 3.301 1.23a11.5 11.5 0 0 1 6.01 0c2.292-1.553 3.298-1.23 3.298-1.23.655 1.652.243 2.873.12 3.176.77.84 1.234 1.91 1.234 3.221 0 4.61-2.807 5.624-5.479 5.921.43.372.814 1.103.814 2.222v3.293c0 .319.216.694.825.576A12.001 12.001 0 0 0 12 .297Z" />
+                            <path d="M12 .297a12 12 0 0 0-3.794 23.385c.6.111.82-.261.82-.577v-2.234c-3.338.726-4.043-1.416-4.043-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.085 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.762-1.605-2.665-.304-5.467-1.333-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.536-1.524.117-3.176 0 0 1.008-.323 3.301 1.23a11.5 11.5 0 0 1 6.01 0c2.292-1.553 3.298-1.23 3.298-1.23.655 1.652.243 2.873.12 3.176.77.84 1.234 1.91 1.234 3.221 0 4.61-2.807 5.624-5.479 5.921.43.372.814 1.103.814 2.222v3.293c0 .319.216.694.825.576A12.001 12.001 0 0 0 12 .297Z" />
                         </svg>
                         GitHub</a>
                 </div>

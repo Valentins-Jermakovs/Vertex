@@ -1,25 +1,40 @@
 :root {
-    --paper: #deddd5;
-    --paper-alt: #d7d6ce;
-    --paper-card: #e7e6de;
-    --ink: #263139;
-    --muted: #505b60;
-    --blue: #315b73;
-    --blue-dark: #24485e;
-    --line: #b9bcb6;
-    --bs-body-bg: var(--paper);
+    --bg: #161616;
+    --layer: #1c1c1c;
+    --card: #262626;
+    --line: #393939;
+    --ink: #f4f4f4;
+    --muted: #a8a8a8;
+    --blue: #0f62fe;
+    --blue-hover: #0353e9;
+    --link: #78a9ff;
+    --link-hover: #a6c8ff;
+    --purple: #8a3ffc;
+    --teal: #08bdba;
+    --navy: #0043ce;
+    --cyan: #33b1ff;
+    --green: #42be65;
+    --bs-body-bg: var(--bg);
     --bs-body-color: var(--ink);
     --bs-primary: var(--blue);
-    --bs-primary-rgb: 49, 91, 115;
-    --bs-link-color: var(--blue-dark);
-    --bs-link-hover-color: var(--blue);
+    --bs-primary-rgb: 15, 98, 254;
+    --bs-secondary-rgb: 168, 168, 168;
     --bs-border-color: var(--line);
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
     font: 18px/1.65 "IBM Plex Sans", sans-serif;
-    background: var(--paper) url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.06'/%3E%3C/svg%3E") repeat;
+    background: var(--bg);
     color: var(--ink);
+}
+
+::selection {
+    background: var(--blue);
+    color: #fff;
 }
 
 h1,
@@ -38,15 +53,15 @@ h2 {
 }
 
 a {
-    color: var(--blue-dark);
+    color: var(--link);
 }
 
 a:hover {
-    color: var(--blue);
+    color: var(--link-hover);
 }
 
 :focus-visible {
-    outline: 3px solid var(--blue-dark);
+    outline: 3px solid var(--link);
     outline-offset: 4px;
 }
 
@@ -54,46 +69,80 @@ section[id] {
     scroll-margin-top: 5rem;
 }
 
+/* Scroll progress bar in the four avatar colours (CSS only) */
+@supports (animation-timeline: scroll()) {
+    body::before {
+        content: "";
+        position: fixed;
+        inset: 0 0 auto;
+        height: 4px;
+        z-index: 1100;
+        transform-origin: 0 50%;
+        background: linear-gradient(90deg, var(--blue), var(--purple), var(--teal), var(--navy));
+        animation: progress linear both;
+        animation-timeline: scroll();
+    }
+}
+
+@keyframes progress {
+    from {
+        transform: scaleX(0);
+    }
+}
+
 .skip-link {
     position: absolute;
     top: -4rem;
     left: 1rem;
-    z-index: 20;
+    z-index: 1100;
     padding: .6rem 1rem;
-    background: var(--paper-card);
+    background: var(--card);
+    color: var(--ink);
 }
 
 .skip-link:focus {
     top: .75rem;
 }
 
-header,
+header {
+    background: rgba(22, 22, 22, .88);
+    backdrop-filter: blur(8px);
+}
+
 footer {
-    background-color: var(--paper);
+    background: var(--bg);
 }
 
 .brand {
+    display: flex;
+    align-items: center;
+    gap: .6rem;
     color: var(--ink);
     font-size: 1.1rem;
     font-weight: 600;
     text-decoration: none;
 }
 
-header nav a,
-footer a {
+.brand:hover {
     color: var(--ink);
+}
+
+header nav a {
+    color: var(--muted);
     text-decoration: none;
 }
 
-header nav a:hover,
-footer a:hover {
+header nav a:hover {
+    color: var(--ink);
     text-decoration: underline;
-    text-underline-offset: .2em;
+    text-decoration-color: var(--blue);
+    text-decoration-thickness: 2px;
+    text-underline-offset: .35em;
 }
 
 .eyebrow {
     margin-bottom: .6rem;
-    color: var(--blue-dark);
+    color: var(--link);
     font: 500 .85rem/1.5 "IBM Plex Mono", monospace;
     letter-spacing: .04em;
 }
@@ -105,29 +154,103 @@ footer a:hover {
     margin-right: .25rem;
 }
 
-.paper-section {
-    background: var(--paper-alt);
+/* Hero: Carbon dot grid + monogram */
+.hero {
+    background:
+        linear-gradient(transparent 55%, var(--bg)),
+        radial-gradient(#303030 1.5px, transparent 1.5px) 0 0 / 32px 32px;
 }
 
+.hero-art {
+    display: block;
+    width: min(100%, 380px);
+    margin: auto;
+    transition: transform .2s ease-out;
+}
+
+.hero-art .ring {
+    fill: none;
+    stroke: #525252;
+    stroke-width: 20;
+    stroke-dasharray: 3 22.02;
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: spin 120s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.alt-section {
+    background: var(--layer);
+}
+
+/* Cards get a top edge in one of the avatar colours */
 .card {
-    --bs-card-bg: var(--paper-card);
+    --bs-card-bg: var(--card);
     --bs-card-border-color: var(--line);
     --bs-card-border-radius: 0;
+    border-top: 3px solid var(--c, var(--blue));
+    transition: transform .2s, background .2s;
 }
+
+.card:hover {
+    transform: translateY(-4px);
+    background: #2e2e2e;
+}
+
+.col:nth-child(2) .card { --c: var(--purple); }
+.col:nth-child(3) .card { --c: var(--teal); }
+.col:nth-child(4) .card { --c: var(--cyan); }
+.col:nth-child(5) .card { --c: var(--green); }
 
 .card-body p,
 .about-lead {
     color: var(--muted);
 }
 
+.about-lead {
+    font-size: 1.4rem;
+}
+
 .list-group {
     --bs-list-group-bg: transparent;
+    --bs-list-group-color: var(--ink);
     --bs-list-group-border-color: var(--line);
     --bs-list-group-border-radius: 0;
 }
 
-.list-group-item {
-    color: var(--ink);
+/* Numbered projects */
+#projects .list-group {
+    counter-reset: p;
+}
+
+#projects article {
+    transition: padding-left .2s, box-shadow .2s;
+}
+
+#projects article:hover {
+    padding-left: 1rem !important;
+    box-shadow: inset 3px 0 var(--blue);
+}
+
+#projects h3::before {
+    counter-increment: p;
+    content: "0" counter(p);
+    margin-right: .75rem;
+    color: var(--muted);
+    font: 500 .85rem "IBM Plex Mono", monospace;
+}
+
+#projects h3 a {
+    text-decoration: none;
+}
+
+#projects h3 a::after {
+    content: " ↗";
 }
 
 .btn {
@@ -137,15 +260,15 @@ footer a:hover {
 .btn-primary {
     --bs-btn-bg: var(--blue);
     --bs-btn-border-color: var(--blue);
-    --bs-btn-hover-bg: var(--blue-dark);
-    --bs-btn-hover-border-color: var(--blue-dark);
+    --bs-btn-hover-bg: var(--blue-hover);
+    --bs-btn-hover-border-color: var(--blue-hover);
 }
 
 .btn-outline-primary {
-    --bs-btn-color: var(--blue-dark);
+    --bs-btn-color: var(--link);
     --bs-btn-border-color: var(--blue);
-    --bs-btn-hover-bg: var(--blue-dark);
-    --bs-btn-hover-border-color: var(--blue-dark);
+    --bs-btn-hover-bg: var(--blue);
+    --bs-btn-hover-border-color: var(--blue);
 }
 
 .btn i,
@@ -156,7 +279,7 @@ footer a:hover {
 }
 
 .mobile-nav-panel {
-    background: var(--paper);
+    background: var(--bg);
 }
 
 #mobileMenu.collapsing {
@@ -164,12 +287,17 @@ footer a:hover {
 }
 
 @media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
 
-    *,
-    *::before,
-    *::after {
-        scroll-behavior: auto !important;
-        animation-duration: .01ms !important;
-        transition-duration: .01ms !important;
+    .hero-art .ring {
+        animation: none;
+    }
+
+    .hero-art,
+    .card,
+    #projects article {
+        transition: none;
     }
 }
